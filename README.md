@@ -23,9 +23,15 @@ technical execution.
 
 ### Lex — Legal Intelligence
 
-An AI application prototype exploring legal research,
-document intelligence and enterprise knowledge
-workflows.
+Working prototype
+
+An AI-powered application exploring legal research, document analysis and enterprise knowledge workflows.
+
+What I'm exploring
+- AI application architecture
+- Document intelligence and contextual retrieval
+- Enterprise workflow design
+- The gap between functional prototypes and production ready software
 
 ## Areas of Exploration
 
