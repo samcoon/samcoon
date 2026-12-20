@@ -21,17 +21,19 @@ technical execution.
 
 ## Selected Projects
 
-### Lex — Legal Intelligence
+### [LexPilot AI — Legal Intelligence](https://github.com/samcoon/lexpilot-ai)
 
-Working prototype
+**Working educational prototype**
 
-An AI-powered application exploring legal research, document analysis and enterprise knowledge workflows.
+A full-stack AI contract intelligence application exploring document analysis, evidence-grounded Q&A, semantic retrieval, citation verification and structured contract-review workflows.
 
-What I'm exploring
+**What I'm exploring**
 - AI application architecture
 - Document intelligence and contextual retrieval
 - Enterprise workflow design
-- The gap between functional prototypes and production ready software
+- The gap between functional prototypes and production-ready software
+
+[View the project, screenshots, architecture and evaluation results](https://github.com/samcoon/lexpilot-ai#readme)
 
 ## Areas of Exploration
 
